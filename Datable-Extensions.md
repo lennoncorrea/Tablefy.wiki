@@ -1,5 +1,3 @@
-# Datable Extensions
-
 ## To
 The To<T> method is a generic method that converts a DataTable object to a collection of objects of type T. This method is defined as a static method and can be called on any DataTable object.
 
