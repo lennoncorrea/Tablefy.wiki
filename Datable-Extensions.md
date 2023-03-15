@@ -35,6 +35,7 @@ foreach (Person person in people)
 }
 ```
 
+Output:
 ```csharp
 John Doe, 30
 Jane Smith, 25
@@ -79,6 +80,7 @@ Console.WriteLine(csvString);
 
 ```
 
+Output:
 ```csharp
 Name,Age
 John Doe,30
