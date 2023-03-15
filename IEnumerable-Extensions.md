@@ -1,5 +1,3 @@
-# IEnumerable Extensions
-
 ## ToCSV
 The ToCSV<T> method is an extension method that converts an IEnumerable<T> collection to a comma-separated value (CSV) string. This method is defined as a static method and can be called on any object that implements the IEnumerable<T> interface.
 
