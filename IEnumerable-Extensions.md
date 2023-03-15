@@ -32,9 +32,10 @@ string csvString = Encoding.UTF8.GetString(csvBytes);
 
 // Display the contents of the CSV string
 Console.WriteLine(csvString);
+```
 
-```csharp
 Output:
+```csharp
 Name,Age
 John Doe,30
 Jane Smith,25
